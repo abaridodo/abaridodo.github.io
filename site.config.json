@@ -1,0 +1,24 @@
+{
+  "name": "Abari",
+  "alternateNames": ["Abari Dodo", "Dodo Mamane", "Abari", "Mamane Abari Dodo"],
+  "tagline": "An engineer by training, a builder by inclination, and a student of many things by curiosity.",
+  "homeTitle": "Abari Dodo Mamane · Ingénieur IA embarquée",
+  "keywords": ["Abari Dodo", "Dodo Mamane", "Abari Dodo Mamane", "ingénieur IA embarquée", "IA embarquée", "Edge AI", "TinyML", "Africa IA"],
+  "description": "About me, plus my reading, writing and projects.",
+  "url": "https://abaridodo.github.io",
+  "lang": "en",
+  "cloudflareAnalyticsToken": "4c22f5b986f8415e90835f67d05c9f72",
+  "ogImage": "og-image.jpg",
+  "sameAs": ["https://www.linkedin.com/in/abaridodo/"],
+  "social": [
+    ["GitHub", "https://github.com/abaridodo"],
+    ["Twitter", "https://twitter.com/dodoabari"],
+    ["Bluesky", "https://bsky.app/"],
+    ["LinkedIn", "https://www.linkedin.com/in/abaridodo"]
+  ],
+  "bot": {
+    "endpoint": "https://ask-about-me.abaridodo.workers.dev",
+  "suggestions": ["What is Abari working on?", "How can I contact him?", "What are his projects?", "What are his interests?"]
+
+}
+}

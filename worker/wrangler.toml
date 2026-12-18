@@ -1,0 +1,26 @@
+# Cloudflare Worker for the "Ask about me" chat bot.
+# Setup steps are in ../README.md (section "Ask-about-me bot").
+name = "ask-about-me"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+
+[vars]
+# Your site's address. The Worker reads your briefing from SITE_URL/bot.txt
+SITE_URL = "https://abaridodo.github.io"
+# Sites allowed to use this bot (comma-separated). localhost is for testing with npm run dev.
+ALLOWED_ORIGINS = "https://abaridodo.github.io,http://localhost:3000"
+# Claude model. Haiku is fast and the cheapest.
+MODEL = "claude-haiku-5-5"
+# Longest answer, in tokens (about 3/4 of a word each). Keeps answers short and costs low.
+MAX_TOKENS = "700"
+
+# Each visitor (IP address) can ask at most 8 questions per minute.
+[[ratelimits]]
+name = "RATE_LIMITER"
+namespace_id = "4207"
+  [ratelimits.simple]
+  limit = 8
+  period = 60
+
+# Your Claude API key is NOT written here. It is stored as a secret with:
+#   npx wrangler secret put ANTHROPIC_API_KEY

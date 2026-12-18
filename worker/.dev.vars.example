@@ -1,0 +1,4 @@
+# Copy this file to .dev.vars (same folder) to test the bot locally with: npm run dev
+# .dev.vars is ignored by git, so your key stays on your computer.
+ANTHROPIC_API_KEY=sk-ant-your-key-here
+SITE_URL=http://localhost:3000

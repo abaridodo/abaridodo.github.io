@@ -6,9 +6,9 @@ compatibility_date = "2026-11-01"
 
 [vars]
 # Your site's address. The Worker reads your briefing from SITE_URL/bot.txt
-SITE_URL = "https://abaridodo.github.io"
+SITE_URL = "https://abari.tech"
 # Sites allowed to use this bot (comma-separated). localhost is for testing with npm run dev.
-ALLOWED_ORIGINS = "https://abaridodo.github.io,http://localhost:3000"
+ALLOWED_ORIGINS = "https://abaridodo.github.io,http://localhost:3000,https://abari.tech"
 # Claude model. Haiku is fast and the cheapest.
 MODEL = "claude-haiku-5-5"
 # Longest answer, in tokens (about 3/4 of a word each). Keeps answers short and costs low.
